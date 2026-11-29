@@ -55,7 +55,7 @@ jobs:
         working-directory: web
         run: hugo --baseURL "${{ vars.BASE_URL }}"
 
-      - uses: aws-actions/configure-aws-credentials@v6.3.0
+      - uses: aws-actions/configure-aws-credentials@v6.3.1
         with:
           role-to-assume: ${{ env.ASSUME_ROLE }}
           aws-region: ap-northeast-1
