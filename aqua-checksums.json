@@ -26,28 +26,28 @@
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/gohugoio/hugo/v0.170.1/hugo_0.170.1_darwin-universal.pkg",
-      "checksum": "F7672F5E47F13C488ECD9AE96450ED9D2044629D60FE23570312E896C1918D73",
+      "id": "github_release/github.com/gohugoio/hugo/v0.171.0/hugo_0.171.0_darwin-universal.pkg",
+      "checksum": "432D5077CBC728E003B0B129AA4B36DC5ED6D1DFF5649701FFAAC2BA474E869A",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/gohugoio/hugo/v0.170.1/hugo_0.170.1_linux-amd64.tar.gz",
-      "checksum": "841A5462853AEFC9942E4DE1E8A5D75584B6A5181941E6AD3F1D745190E03CD8",
+      "id": "github_release/github.com/gohugoio/hugo/v0.171.0/hugo_0.171.0_linux-amd64.tar.gz",
+      "checksum": "1529EE0F88812ADE2F8B3DBEA82F5947E39AF2E95E1D68B2C184DEB066180150",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/gohugoio/hugo/v0.170.1/hugo_0.170.1_linux-arm64.tar.gz",
-      "checksum": "6F57F13BC47C000C0D36C7F5A446D6C06F7956D8E102CC2A13735E0C0225B2D2",
+      "id": "github_release/github.com/gohugoio/hugo/v0.171.0/hugo_0.171.0_linux-arm64.tar.gz",
+      "checksum": "73721007354EB6F56EA8945D48B7B9020C29F2A61436D24913DFD93CDD896741",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/gohugoio/hugo/v0.170.1/hugo_0.170.1_windows-amd64.zip",
-      "checksum": "E4A8BEC642B5D18F451452FAFB318BBB6B7F09E5208F3DCA76A204C888C9E072",
+      "id": "github_release/github.com/gohugoio/hugo/v0.171.0/hugo_0.171.0_windows-amd64.zip",
+      "checksum": "DFB3CE650476A9DD310F3A0A46AF48E57842C7F19460BF2D5D17E023FE12B21F",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/gohugoio/hugo/v0.170.1/hugo_0.170.1_windows-arm64.zip",
-      "checksum": "5D19B657EC60144F75CD326D9E82A0E55FCD72E8E4ED178562DDD5856B6E1757",
+      "id": "github_release/github.com/gohugoio/hugo/v0.171.0/hugo_0.171.0_windows-arm64.zip",
+      "checksum": "2C7BA970CF14179E7C78396A1A0FA3DE0DD1CB8D24747F4B14FCE076E24AB7CA",
       "algorithm": "sha256"
     },
     {
