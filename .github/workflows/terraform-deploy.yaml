@@ -43,7 +43,7 @@ jobs:
       # aqua を使って必要なツールをインストールする
       - uses: aquaproj/aqua-installer@v4.1.2
         with:
-          aqua_version: v2.66.1
+          aqua_version: v2.66.7
 
       # 変更のあった作業ディレクトリを取得する Action
       - uses: suzuki-shunsuke/tfaction@v2.3.5
@@ -86,7 +86,7 @@ jobs:
 
       - uses: aquaproj/aqua-installer@v4.1.2
         with:
-          aqua_version: v2.66.1
+          aqua_version: v2.66.7
         env:
           AQUA_GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
 
