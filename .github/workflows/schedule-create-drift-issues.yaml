@@ -16,5 +16,5 @@ permissions:
 
 jobs:
   create-drift-issues:
-    uses: shimosyan/.github/.github/workflows/wc-schedule-create-drift-issues.yaml@31ce14366ce7e5326174c86aba7428be4d98e4bf # main
+    uses: shimosyan/.github/.github/workflows/wc-schedule-create-drift-issues.yaml@f133a432dbc469198dde6692bfcce22830aab8eb # main
     secrets: inherit
